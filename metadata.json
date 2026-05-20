@@ -1,0 +1,6 @@
+{
+  "name": "Bazaar Store",
+  "description": "A professional Android e-commerce application using Jetpack Compose and Supabase backend with high-fidelity MVVM architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
